@@ -1,4 +1,4 @@
-:root {
+/* :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
@@ -65,4 +65,14 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
+} */
+
+h1{
+  color: red;
+  background-color: rgb(180, 235, 210);
+  width: auto;
+  border-radius: 20px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  box-shadow: 10px 12px hwb(0 55% 44%);
 }
